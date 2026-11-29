@@ -1,0 +1,120 @@
+a4a	100% filled	Industry Sampling Sector
+a6a	100% filled	Sampling Size
+a3a	100% filled	Region of The Establishment
+a6c	100% filled	Screener Size
+a7	100% filled	Establishment part of a multi-establishment Firm?
+a7a	20% filled	Number of Establishments In The Firm
+a7b	20% filled	Is This Establishment The Headquarters Location?
+a11	16% filled	If Hq, Financial Statements Independent of The Rest of Establishment
+a9	3% filled	Establishment'S Financial Statements Prepared Separately From Hq Statements
+b5	100% filled	Year Establishment Began Operations
+b6	100% filled	Number of Full-Time Employees of The Establishment When It Started Operations
+b6b	100% filled	In What Year Was This Establishment Formally Registered?
+b7	100% filled	How Many Years of Experience Working In This Sector Does The Top Manager Have?
+b8	100% filled	Does Establishment Have An Internationally-Recognized Quality Certification?
+c6	100% filled	Over Last FY, Did This Establishment Experience Power Outages?
+c7	79% filled	Number of Power Outages Experienced In A Typical Month In Last Fiscal Year
+c8a	79% filled	Average Duration of Power Outages: Hours
+c8b	79% filled	Average Duration of Power Outages: Minutes
+c9a	70% filled	In Last FY, Losses As % of Annual Sales Due To Power Outages
+c9b	9% filled	In Last FY, Value of Losses Due To Power Outages
+c10	100% filled	Generator Shared or Owned Over The Course of Last Fiscal Year?
+c11	63% filled	% Electricity From Generator Owned/Shared By The Establishment In Last FY
+c43	100% filled	Over FY, did establishment use on-site solar panels?
+c44	15% filled	Percentage of electricity from solar panels
+c22b	100% filled	Establishment Has Its Own Website
+d1a1a	100% filled	Establishment'S Main Product/Service Last FY
+d1a3	100% filled	Main Product/Service: Percent of Total Annual Sales
+d2	100% filled	In Last Fiscal Year, What Were This EstablishmentâS Total Annual Sales?
+n3	100% filled	What were the establishment's sales 3 years ago?
+f1	36% filled	In Last FY, What Was The Capacity Utilization (%) of This Establishment?
+d3b	100% filled	% of Sales: Indirect Exports
+d3c	100% filled	% of Sales: Direct Exports
+d31x	100% filled	Main destination of exports (country code)
+d42	12% filled	When goods exported directly, was any inspection, certification, or licensing do
+d4a	12% filled	In Last FY, Avg. Num. of Days For Exported Goods To Clear Customs?
+d4b	12% filled	If less than a day, total hours for exported goods to clear customs
+d342	12% filled	Costs to Comply with all Export Requirements (% of value of goods exported)
+d8	21% filled	In What Year Did This Establishment First Export Directly or Indirectly?
+o1	100% filled	In the last three years, establishment had any commercial dispute?
+r2	59% filled	Did This Establishment Monitor Any Production/Service Performance Indicators?
+r4	59% filled	Did This Establishment Have Production/Service Provision Targets?
+r7	53% filled	Who Was Aware of The Production/Service Provision Targets At This Establishment?
+e1	100% filled	In Last FY, Main Market For Establishment'S Main Product
+e312	95% filled	Which Best Descibes Establishment's Main Market
+e33	100% filled	Establishment can increase prices more than competitors without losing customers
+e11	100% filled	Does This Establishment Compete Against Unregistered or Informal Firms?
+h2	29% filled	New Products/Services Also New For Thr Establishment'S Main Market
+h5	100% filled	During Last 3 Yrs, Establishment Introduced New/Significantly Improved Process
+h62x	100% filled	Describe Main New/Significantly Improved Process This Establishment Introduced
+h8	100% filled	During Last Fiscal Year, Establishment Spent On R&D (Excl Market Research)?
+g5a	18% filled	What Is The Total Selling Area In This Establishment?
+ge7	100% filled	Over the last 3 years, establishment monitor its CO2 emissions?
+ge8d	100% filled	Over last 3 years, establishment adopt energy management measures?
+k4	100% filled	Did This Establishment Purchase Any Fixed Assets In Last FY?
+k6	100% filled	Does This Establishment Have A Checking And\or Saving Account?
+k82b	100% filled	Establishment Has A Line of Creidt from a Financial Institution?
+k82a	100% filled	Establishment Has A Loan From A Financial Institution?
+k9	51% filled	Type of Financial Institution That Granted The Line of Credit or Loan
+k10	51% filled	Year When The Most Recent Loan/Line of Credit Approved
+k11	51% filled	For The Most Recent Loan, What Was The Value At The Time of Approval?
+k13	51% filled	Financing Required For The Most Recent Line of Credit or Loan
+k14a	39% filled	Type of Collateral Required For The Most Recent Loan? Land, Buildings
+k14b	39% filled	Type of Collateral Required For The Most Recent Loan? Equipment
+k14c	39% filled	Type of Collateral Required For The Most Recent Loan? Accounts
+k14d	39% filled	Type of Collateral Required For The Most Recent Loan? Personal Assets
+k14e	39% filled	Type of Collateral Required For The Most Recent Loan? Other
+k15a	39% filled	Value of Collateral Required For The Most Recent Credit/Loan
+k15d	100% filled	Outstanding Personal Loans Used To Finance Establishment'S Business Activities?
+k162a	100% filled	In Last FY, Did Establishment Apply For Loans from Financial Institution?
+k162b	100% filled	In Last FY, Did Establishment Apply For Line of Credit from Financial Institutio
+k17	69% filled	Main Reason For Not Applying For New Loans or New Lines of Credit
+k20a1	31% filled	What Was The Outcome of That Most Recent Application For Loan/Line of Credit?
+k32	23% filled	Days to receive a decision about most recent loan application
+k21	100% filled	Financial Statements Checked & Certified By External Auditor In Last FY?
+j3	100% filled	Over The Last 12 Months, Was This Establishment Inspected By Tax officials?
+j32	64% filled	Did any of these visits or meetings consist of a tax audit?
+j33	27% filled	Weeks until final audit report was received
+j36	100% filled	In last FY, did establishment file taxes electronically
+j37	100% filled	In last FY, did establishment pay taxes electronically
+j38	100% filled	In the last 3 yrs., establishment has applied for a VAT refund
+j42	100% filled	Establishment has held a govt contract in last 3 yrs?
+j7a	98% filled	Percent of Total Annual Sales Paid In Informal Payments
+c30a	100% filled	How Much of An Obstacle: Electricity To Operations of This Establishment?
+e30	100% filled	How Much of An Obstacle: Practices of Competitors In Informal Sector?
+c30_electricity_pos	100% filled	M30: rotation position 8
+m1a	100% filled	Biggest Obstacle Affecting The Operation of This Establishment
+m1a_electricity_pos	100% filled	m1a: Position  of Electricity
+m1a_informal_pos	100% filled	m1a: Position of Practices of competitors in the informal sector
+l1	100% filled	Num. Permanent, Full-Time Employees At End of Last Fiscal Year
+l2	100% filled	Num. Permanent, Full-Time Employees At End of 3 Fiscal Years Ago
+l3a	36% filled	Num. Full-Time Employees At End of Last FY: Production Workers
+l3b	36% filled	Num. Full-Time Employees At End of Last FY: Non-Production Workers
+l5a	36% filled	Num. Full-Time Employees At End of Last FY: Women Production Workers
+l5b	36% filled	Num. Full-Time Employees At End of Last FY: Women Non-Production Workers
+l5	64% filled	Num. Full-Time Employees At End of Last FY: Women
+l4a1	100% filled	Num. of Permanent, Full-Time Skilled Production Workers, Last FY
+l4a2	100% filled	Num. of Permanent, Full-Time Semi-skilled Production Workers, Last FY
+l4b	100% filled	Num. of Permanent, Full-Time Low-skilled Production Workers, Last FY
+l10	100% filled	Formal Training Programs For Permanent, Full-Time Employees In Last FY
+l11a1	16% filled	Training Programs Amount: Production Full-Time Permanent Employees Trained
+l11a	0% filled	% Permanent Full-Time Production Employees Received Formal Training In Last FY
+l11b1	16% filled	Training Programs Amount:Non-Production Full-Time Permanent Employees Trained
+l11b	0% filled	% Permanent Fulltime Nonproduction Employees Received Formal Training In Last FY
+l12a1	38% filled	Training Programs Amount: Full-Time Permanent Women Employees Trained
+l12a	1% filled	% Permanent Full-Time Women Employees Received Formal Training In Last FY
+l34	100% filled	In the last 3 yrs., establishment has dismissed any permanent, full-time workers
+l35	33% filled	Typical number of weeks to dismiss full-time permanent worker
+l6	100% filled	Num. Full-Time Temporary Employees At End of Last FY
+l6a	35% filled	Women Temporary, Full-Time Workers Employed Throughout Last FY
+l8	35% filled	Avg. Length of Employment of All Full-Time Temporary Employees In Last FY
+l37	100% filled	In the last 3 yrs., establishment has been involved in any labor dispute
+l40	100% filled	In last FY, was establishment visited by health and safety inspectors
+c32	100% filled	Electricity consumption in a typical month (kWh)
+c32b	99% filled	Cost of monthly electricity consumption
+n7a	36% filled	Cost For Establishment To Re-Purchase All of Its Machinery
+a3	100% filled	Size of Locality
+stratificationregioncode	100% filled	stratificationregioncode
+stratificationsizecode	100% filled	stratificationsizecode
+stratificationsectorcode	100% filled	stratificationsectorcode
+stratificationpanelcode	100% filled	panelcode

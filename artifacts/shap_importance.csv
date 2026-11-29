@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+is_nigeria,0.6045907
+log_employees,0.29703012
+audited,0.22631522
+women_share,0.19740921
+energy_cost_share,0.15809931
+firm_age,0.15191272
+outage_loss_pct,0.14487821
+gen_share,0.12813899
+electricity_obstacle,0.11118868
+outages_per_month,0.10790157
+has_website,0.10372044
+export_share,0.06568664
+quality_cert,0.02929303
+multi_establishment,0.022658892
+generator,0.008822716

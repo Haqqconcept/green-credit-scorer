@@ -1,0 +1,8 @@
+{
+  "holdout_auc": 0.738,
+  "cv_auc": 0.742,
+  "cv_std": 0.008,
+  "q1_share": 0.166,
+  "n_firms": 2061,
+  "n_test": 413
+}
