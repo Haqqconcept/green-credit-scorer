@@ -145,6 +145,21 @@ with tab2:
         "- The live scorer uses XGBoost because it supports exact SHAP explanations."
     )
 
+with tab2:
+    st.subheader("Key insights from exploratory analysis (WBES 2025)")
+    eda = pd.read_csv("artifacts/eda_summary.csv")
+    titles = list(eda["chart"].unique())
+    for i in range(0, len(titles), 2):
+        cols = st.columns(2)
+        for col, t in zip(cols, titles[i:i + 2]):
+            d = eda[eda.chart == t].sort_values("order")
+            fig = px.bar(d, x="group", y="value", color="country", barmode="group", title=t,
+                         labels={"value": "Share of firms", "group": "", "country": ""},
+                         category_orders={"group": list(d["group"].unique())})
+            fig.update_yaxes(tickformat=".0%")
+            col.plotly_chart(fig, width="stretch")
+    st.caption("Groups with fewer than 20 firms are hidden. These are associations in the survey, not causes.")
+
 with st.expander("Method and limitations"):
     st.write(f"Model A: XGBoost, holdout AUC {met['holdout_auc']}, 5-fold CV AUC {met['cv_auc']} "
              f"(+/- {met['cv_std']}), {met['n_firms']} firms. Excluded means no loan and no line of "
