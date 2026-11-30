@@ -159,6 +159,20 @@ with tab2:
             fig.update_yaxes(tickformat=".0%")
             col.plotly_chart(fig, width="stretch")
     st.caption("Groups with fewer than 20 firms are hidden. These are associations in the survey, not causes.")
+    st.markdown(
+        "**Key insights**\n"
+        "- **Size matters most.** Among Nigerian firms with under 10 employees, 86% have no formal credit; "
+        "at 100+ employees it is 66%. Kenya: 60% falling to 37%.\n"
+        "- **Audited accounts go with access.** Kenya: 64% excluded without an audit, 44% with one. "
+        "Nigeria: 84% against 72%.\n"
+        "- **Going green does not guarantee credit.** 71% of Nigerian firms that use solar still have no "
+        "formal loan or credit line (Kenya: 33%).\n"
+        "- **Nigerian firms are as green in practice as Kenyan ones, or more:** 22% use solar (Kenya 15%) and "
+        "46% have energy management measures (Kenya 38%), yet they are far more excluded.\n"
+        "- **Some patterns look counterintuitive.** Generator owners and firms reporting larger outage losses "
+        "are less excluded in Kenya, probably because they are bigger or more formal. These are raw "
+        "comparisons that do not control for firm size, so they are associations, not causes."
+    )
 
 with st.expander("Method and limitations"):
     st.write(f"Model A: XGBoost, holdout AUC {met['holdout_auc']}, 5-fold CV AUC {met['cv_auc']} "
