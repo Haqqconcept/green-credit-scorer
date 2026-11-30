@@ -94,6 +94,34 @@ with tab2:
     st.plotly_chart(px.bar(summ, x="country", y="q1_share",
                     title="Share of firms in Q1 (excluded but green)"), width="stretch")
 
+with tab2:
+    st.subheader("Top 10 drivers of financial exclusion")
+    imp = pd.read_csv("artifacts/shap_importance.csv").head(10)
+    names = {
+        "is_nigeria": "Country (Nigeria vs Kenya)",
+        "log_employees": "Firm size (employees)",
+        "audited": "Externally audited accounts",
+        "women_share": "Women's share of workforce",
+        "energy_cost_share": "Electricity cost / sales",
+        "firm_age": "Firm age",
+        "outage_loss_pct": "Sales lost to outages",
+        "gen_share": "Electricity from generator",
+        "outages_per_month": "Outages per month",
+        "electricity_obstacle": "Electricity as obstacle",
+        "export_share": "Export share",
+        "has_website": "Has a website",
+        "quality_cert": "Quality certificate",
+        "multi_establishment": "Multi-establishment firm",
+        "generator": "Owns a generator",
+    }
+    imp["feature"] = imp["feature"].map(names).fillna(imp["feature"])
+    fig_imp = px.bar(imp[::-1], x="mean_abs_shap", y="feature", orientation="h",
+                     labels={"mean_abs_shap": "Average impact on exclusion probability (SHAP)",
+                             "feature": ""})
+    st.plotly_chart(fig_imp, width="stretch")
+    st.caption("The same features drive access to formal finance in the opposite direction. "
+               "Importance is measured across both countries; the model learned from real WBES data.")
+
 with st.expander("Method and limitations"):
     st.write(f"Model A: XGBoost, holdout AUC {met['holdout_auc']}, 5-fold CV AUC {met['cv_auc']} "
              f"(+/- {met['cv_std']}), {met['n_firms']} firms. Excluded means no loan and no line of "
