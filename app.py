@@ -122,6 +122,29 @@ with tab2:
     st.caption("The same features drive access to formal finance in the opposite direction. "
                "Importance is measured across both countries; the model learned from real WBES data.")
 
+with tab2:
+    st.subheader("Model comparison: does a different model predict exclusion better?")
+    cmp = pd.read_csv("artifacts/model_comparison.csv")
+    fig_cmp = px.bar(cmp[::-1], x="cv_auc", y="model", orientation="h",
+                     error_x="std", text="cv_auc",
+                     labels={"cv_auc": "5-fold cross-validated ROC-AUC", "model": ""})
+    fig_cmp.update_xaxes(range=[0.5, 0.8])
+    fig_cmp.update_traces(texttemplate="%{text:.3f}", textposition="inside")
+    st.plotly_chart(fig_cmp, width="stretch")
+    st.caption("Axis starts at 0.5 (random guessing). Error bars show fold-to-fold spread. "
+               "CatBoost was not run (download limits).")
+    st.markdown(
+        "**What we found**\n"
+        "- The three tree-based models (ExtraTrees, LightGBM, XGBoost) score within 0.002 of each other, "
+        "so none is clearly better for predicting exclusion probability.\n"
+        "- A simple logistic regression is only about 0.02 behind, which suggests the limit is the data "
+        "(about 1,000 firms per country), not the algorithm.\n"
+        "- Averaging the four models gives the highest AUC (0.750 vs 0.742 for XGBoost) and the steadiest "
+        "results across folds. The gain is under 0.01, so it is promising rather than proven; "
+        "testing it on more countries is the next step.\n"
+        "- The live scorer uses XGBoost because it supports exact SHAP explanations."
+    )
+
 with st.expander("Method and limitations"):
     st.write(f"Model A: XGBoost, holdout AUC {met['holdout_auc']}, 5-fold CV AUC {met['cv_auc']} "
              f"(+/- {met['cv_std']}), {met['n_firms']} firms. Excluded means no loan and no line of "

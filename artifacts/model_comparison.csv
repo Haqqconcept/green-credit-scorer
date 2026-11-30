@@ -1,0 +1,6 @@
+model,cv_auc,std
+Ensemble (average of all),0.7501,0.006
+ExtraTrees,0.7434,0.0075
+LightGBM,0.7421,0.0084
+XGBoost (deployed),0.7418,0.0085
+Logistic Regression (simple),0.7236,0.0133
